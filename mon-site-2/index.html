@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site de N1NOX</title>
+
+    <!-- Police Absolute -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#" onclick="showSection('accueil')">Accueil</a></li>
+            <li><a href="#" onclick="showSection('apropos')">À propos</a></li>
+            <li><a href="#" onclick="showSection('contact')">Nous contacter</a></li>
+            <li><a href="#" onclick="showSection('rejoindre')">Nous rejoindre</a></li>
+        </ul>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="page-section">
+        <h1>Accueil</h1>
+
+        <div class="buttons">
+            <a class="yt" href="https://youtube.com/TONLIEN" target="_blank">S’abonner YouTube</a>
+            <a class="discord" href="https://draftbot.fr" target="_blank">Rejoindre Discord</a>
+        </div>
+
+        <div class="videos">
+            <div class="video" onclick="openVideo('https://www.youtube.com/watch?v=31FXkCF_Yl4')">
+                <img src="images/video1.jpg" alt="Vidéo 1">
+            </div>
+            <div class="video" onclick="openVideo('https://youtu.be/ID2')">
+                <img src="images/video2.jpg" alt="Vidéo 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="apropos" class="page-section hidden">
+        <h1>À propos</h1>
+        <p>🎮 Salut et bienvenue sur mon site ! Je suis un jeune youtubeur de 12 ans passionné par le gaming, Discord et YouTube...</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page-section hidden">
+        <h1>Nous contacter</h1>
+        <p>Viens me MP sur DISCORD : N1NOX</p>
+        <a class="discord" href="https://discord.gg/TONLIEN" target="_blank">Rejoindre Discord</a>
+    </section>
+
+    <!-- NOUS REJOINDRE -->
+    <section id="rejoindre" class="page-section hidden">
+        <h1>Nous rejoindre</h1>
+        <p>Rejoins-nous sur Discord ou YouTube.</p>
+        <a class="discord" href="https://draftbot.fr" target="_blank">Rejoindre Discord</a>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
